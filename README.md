@@ -14,10 +14,10 @@ A fresh, instrumented Remote Browser build based on the existing V3 implementati
 2. Copy `.env.example` to `.env` and review every setting.
 3. Run `npm install`.
 4. Run `chmod +x start.sh tunnel.sh scripts/setup-libs.sh && ./start.sh`.
-5. In another terminal run `./tunnel.sh` to publish port 8079. For anonymous testing, use `ANON=1 ./tunnel.sh` only temporarily.
+5. In another terminal run `./tunnel.sh` to publish port 8077. For anonymous testing, use `ANON=1 ./tunnel.sh` only temporarily.
 
 ## Dev Tunnel access
-For temporary anonymous testing, create/host the tunnel with anonymous access explicitly enabled. The tunnel must forward TCP port 8079; the browser client then uses HTTPS/WSS automatically. WebRTC media is separate from the HTTPS/WSS tunnel and requires working ICE connectivity. Configure TURN credentials in environment variables; never commit them.
+For temporary anonymous testing, create/host the tunnel with anonymous access explicitly enabled. The tunnel must forward TCP port 8077; the browser client then uses HTTPS/WSS automatically. WebRTC media is separate from the HTTPS/WSS tunnel and requires working ICE connectivity. Configure TURN credentials in environment variables; never commit them.
 
 ## Diagnostics
 - `GET /health`: process and dependency readiness.
