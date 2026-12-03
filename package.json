@@ -1,0 +1,14 @@
+{
+  "name": "remote-browser-observable",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote browser with structured end-to-end diagnostics",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "dependencies": {
+    "@roamhq/wrtc": "0.10.0",
+    "ws": "^8.18.0"
+  }
+}
