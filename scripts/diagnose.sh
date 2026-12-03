@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-BASE="${BASE_URL:-http://127.0.0.1:8079}"
+BASE="${BASE_URL:-http://127.0.0.1:8077}"
 TOKEN_ARG=""
 if [ -n "${TOKEN:-}" ]; then TOKEN_ARG="?token=$TOKEN"; fi
 echo "== health =="
