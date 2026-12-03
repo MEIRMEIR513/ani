@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 if [ -f .env ]; then set -a; source .env; set +a; fi
-export PORT="${PORT:-8079}" CDP_PORT="${CDP_PORT:-9224}" HOST="${HOST:-127.0.0.1}"
+export PORT="${PORT:-8077}" CDP_PORT="${CDP_PORT:-9224}" HOST="${HOST:-127.0.0.1}"
 if [ "${TOKEN:-}" = "" ] || [ "${TOKEN:-}" = "REPLACE_WITH_A_LONG_RANDOM_SECRET" ]; then
   export TOKEN="$(openssl rand -hex 32)"
   echo "Generated one-time TOKEN for this process. Keep this terminal private."
