@@ -2,7 +2,7 @@
 const http=require('http'),fs=require('fs'),path=require('path'),crypto=require('crypto');\nconst {log}=require('./logger');\nconst metrics={httpRequests:0,wsOpened:0,wsClosed:0,cdpCommands:0,cdpErrors:0,cdpEvents:0,framesReceived:0,framesSent:0,lastFrameAt:null,lastFrameBytes:0,rtcPeers:0,audioPackets:0};
 const {spawn,execFileSync}=require('child_process'),WebSocket=require('ws');
 let wrtc=null;try{wrtc=require('@roamhq/wrtc');}catch(e){console.warn('[webrtc] native module unavailable; using WebSocket fallback:',e.message);}
-const PORT=Number(process.env.PORT||8079),CDP_PORT=Number(process.env.CDP_PORT||9224),W=1280,H=800;
+const PORT=Number(process.env.PORT||8077),CDP_PORT=Number(process.env.CDP_PORT||9224),W=1280,H=800;
 const TOKEN=process.env.TOKEN||crypto.randomBytes(16).toString('hex'),HOME=process.env.HOME;
 const PROFILE=process.env.PROFILE_DIR||path.join(HOME,'rb-profile-observable'),PROXY=process.env.PROXY;
 const TZ_NAME=process.env.TZ_NAME||'Asia/Jerusalem',LANG_TAG=process.env.LANG_TAG||'he-IL',LANG_BASE=LANG_TAG.split('-')[0];
