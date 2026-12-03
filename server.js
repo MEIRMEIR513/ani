@@ -4,7 +4,7 @@ const {spawn,execFileSync}=require('child_process'),WebSocket=require('ws');
 let wrtc=null;try{wrtc=require('@roamhq/wrtc');}catch(e){console.warn('[webrtc] native module unavailable; using WebSocket fallback:',e.message);}
 const PORT=Number(process.env.PORT||8079),CDP_PORT=Number(process.env.CDP_PORT||9224),W=1280,H=800;
 const TOKEN=process.env.TOKEN||crypto.randomBytes(16).toString('hex'),HOME=process.env.HOME;
-const PROFILE=process.env.PROFILE_DIR||path.join(HOME,'rb-profile-v3'),PROXY=process.env.PROXY;
+const PROFILE=process.env.PROFILE_DIR||path.join(HOME,'rb-profile-observable'),PROXY=process.env.PROXY;
 const TZ_NAME=process.env.TZ_NAME||'Asia/Jerusalem',LANG_TAG=process.env.LANG_TAG||'he-IL',LANG_BASE=LANG_TAG.split('-')[0];
 const REQUIRE_TOKEN=process.env.REQUIRE_TOKEN==='1';
 let RTC_ICE_SERVERS=[{urls:'stun:stun.l.google.com:19302'}];try{if(process.env.RTC_ICE_SERVERS)RTC_ICE_SERVERS=JSON.parse(process.env.RTC_ICE_SERVERS);}catch(e){console.warn('[webrtc] invalid RTC_ICE_SERVERS; using public STUN:',e.message);}
