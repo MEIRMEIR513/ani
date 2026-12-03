@@ -12,7 +12,7 @@ fi
 devtunnel user show >/dev/null 2>&1 || devtunnel user login -d
 if [ "${ANON:-0}" = "1" ]; then
   echo "WARNING: anonymous public access is enabled. Do not use sensitive accounts."
-  exec devtunnel host -p "${PORT:-8079}" --allow-anonymous
+  exec devtunnel host -p "${PORT:-8077}" --allow-anonymous
 else
-  exec devtunnel host -p "${PORT:-8079}"
+  exec devtunnel host -p "${PORT:-8077}"
 fi
